@@ -1,5 +1,5 @@
 ## Properties/Attributes:
-* Translation - these values are also used for positioning elements such as ```Rectangle``` and ```Circle```.
+* Translation
   * `x`
   * `y`
 * `scale`
@@ -14,38 +14,39 @@
 
 ## Visual Components
 
-* ### Graphic (`<a-graphic`)
-  A Graphic must be the outermost component of all Singular graphics to successfully render.
-  * `space`\* - the virtual coordinate space. Can be given as dimensions (x,y) or a square side length (x)
-  
-  _Note that space is **not** a property. It is only an attribute. It sets the `width` and `height` properties._
+### Graphic (`<a-graphic`)
+A Graphic must be the outermost component of all Singular graphics to successfully render.
+* `space`\* - the virtual coordinate space. Can be given as dimensions (x,y) or a square side length (x)
+ 
+_Note that `space` is **not** a property. It is only an attribute. It sets the `width` and `height` properties._
 
-* ### Circle (`<a-circle>`)
-  * `x`
-  * `y`
-  * `radius`
+### Circle (`<a-circle>`)
+* `x`
+* `y`
+* `radius`
 
-* ### Group (`<a-group>`)
+### Group (`<a-group>`)
+Groups contain multiple related components. They are useful for styling and can help performance. 
 
-* ### Line (`<a-line>`)
-  * `x1`
-  * `y1`
-  * `x2`
-  * `y2`
+### Line (`<a-line>`)
+* `x1`
+* `y1`
+* `x2`
+* `y2`
 
-* ### Path (`<a-path>`)
-  A path contains two or more `Point`s
+### Path (`<a-path>`)
+A path contains two or more `Point`s
 
-* ### Point (`<a-point>`)
-  Points are used for representing data. They cannot be rendered.
-  * `x`
-  * `y`
+### Point (`<a-point>`)
+Points are used for representing data. They cannot be rendered.
+* `x`
+* `y`
 
-* ### Rectangle (`<a-rectangle>`)
-    * `x`
-    * `y`
-    * `width`
-    * `height`
+### Rectangle (`<a-rectangle>`)
+* `x`
+* `y`
+* `width`
+* `height`
 
 ## Behavioral Components
 
