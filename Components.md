@@ -12,7 +12,7 @@
 * `strokeWidth`
 * `fill` - the color of the fill (or "none")
 
-## Components
+## Visual Components
 
 * ### Graphic (`<a-graphic`)
   A Graphic must be the outermost component of all Singular graphics to successfully render.
@@ -46,3 +46,7 @@
     * `y`
     * `width`
     * `height`
+
+## Behavioral Components
+
+Coming soon...
