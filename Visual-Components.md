@@ -1,4 +1,3 @@
-# Visual Components
 Visual components are rendered to the screen and can be controlled with the following properties and attributes:
 
 * Translation - these values are also used for positioning elements such as ```Rectangle``` and ```Circle```.
